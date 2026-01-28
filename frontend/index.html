@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Predicción con Random Forest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Clasificación con Random Forest</h2>
+    <p class="subtitle">Ingrese los valores para obtener una predicción</p>
+
+    <form id="form">
+  <input type="number" step="any" name="ph" placeholder="pH" required>
+  <input type="number" step="any" name="Hardness" placeholder="Hardness" required>
+  <input type="number" step="any" name="Solids" placeholder="Solids" required>
+  <input type="number" step="any" name="Chloramines" placeholder="Chloramines" required>
+  <input type="number" step="any" name="Sulfate" placeholder="Sulfate" required>
+  <input type="number" step="any" name="Conductivity" placeholder="Conductivity" required>
+  <input type="number" step="any" name="Organic_carbon" placeholder="Organic Carbon" required>
+  <input type="number" step="any" name="Trihalomethanes" placeholder="Trihalomethanes" required>
+  <input type="number" step="any" name="Turbidity" placeholder="Turbidity" required>
+
+  <button type="submit">Predecir</button>
+</form>
+
+<p id="result"></p>
+
+
+    <div id="loading" class="loading hidden">⏳ Procesando predicción...</div>
+    <div id="resultado" class="result"></div>
+    <div id="error" class="error hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
